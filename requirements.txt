@@ -1,0 +1,20 @@
+# Core scientific stack
+numpy
+pandas
+
+# Modelling
+prophet>=1.1
+xgboost>=2.0
+optuna>=3.0
+
+# Visualisation
+matplotlib
+seaborn
+
+# Notebook environment
+jupyter
+
+# NOTE: the original competition required exact, pinned versions for
+# byte-for-byte reproducibility. If you need to reproduce the leaderboard
+# scores precisely, pin the versions you used (e.g. `pandas==2.2.2`) and
+# regenerate this file with `pip freeze`.

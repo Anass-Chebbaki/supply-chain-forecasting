@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------------------
+# Data (proprietary — NOT redistributed, see data/README.md)
+# ---------------------------------------------------------------------------
+data/**
+!data/README.md
+
+# ---------------------------------------------------------------------------
+# Large model artifacts (the trained booster is derived from proprietary data)
+# Keep only the lightweight metadata that documents the configuration.
+# ---------------------------------------------------------------------------
+models/**
+!models/README.md
+!models/best_xgb_model_meta.json
+
+# Generated submissions / experiment logs / intermediate caches
+*submission*.csv
+score_log.csv
+training_dataset.csv
+prediction_mapping.csv
+final_submission_*.csv
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env_all/
+
+# ---------------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Tooling / OS
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Prophet / Stan compilation artifacts
+*.stan
+*.hpp
